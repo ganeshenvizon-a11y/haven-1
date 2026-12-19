@@ -6,7 +6,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     // 0. Ensure Blog Navigation Link stays active on Blog Page
-    const blogNavLinks = document.querySelectorAll('.nav-link[href*="farmland-for-sale-near-hyderabad"], .nav-link[href*="5-guntas-plot-near-hyderabad-weekend-home"], .nav-link[href*="farm-plot-buying-checklist-7-things-to-verify"], .nav-link[href*="farmland-near-nh-44-location-benefits-connectivity"], .nav-link.blog-nav-active');
+    const blogNavLinks = document.querySelectorAll('.nav-link[href*="farmland-for-sale-near-hyderabad"], .nav-link[href*="5-guntas-plot-near-hyderabad-weekend-home"], .nav-link[href*="farm-plot-buying-checklist-7-things-to-verify"], .nav-link[href*="farmland-near-nh-44-location-benefits-connectivity"], .nav-link[href*="open-plots-in-shadnagar-vara-bliss-county"], .nav-link.blog-nav-active');
     blogNavLinks.forEach(link => link.classList.add('active'));
 
     // Prevent index.html scrollspy from marking Contact active on blog page

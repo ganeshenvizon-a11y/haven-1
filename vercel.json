@@ -1,5 +1,32 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/blog/index", "destination": "/blog", "permanent": true },
+    { "source": "/blog/index.html", "destination": "/blog", "permanent": true },
+    { "source": "/blog/farmland-for-sale-near-hyderabad", "destination": "/farmland-for-sale-near-hyderabad", "permanent": true },
+    { "source": "/blog/farmland-for-sale-near-hyderabad.html", "destination": "/farmland-for-sale-near-hyderabad", "permanent": true },
+    { "source": "/blog/farmland-for-sale-near-hyderabad/index", "destination": "/farmland-for-sale-near-hyderabad", "permanent": true },
+    { "source": "/blog/farmland-for-sale-near-hyderabad/index.html", "destination": "/farmland-for-sale-near-hyderabad", "permanent": true },
+    { "source": "/blog/5-guntas-plot-near-hyderabad-weekend-home", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/blog/5-guntas-plot-near-hyderabad-weekend-home.html", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/blog/5-guntas-plot-near-hyderabad-weekend-home/index", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/blog/5-guntas-plot-near-hyderabad-weekend-home/index.html", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/5-guntas-plot-near-hyderabad-weekend-home/index", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/5-guntas-plot-near-hyderabad-weekend-home/index.html", "destination": "/5-guntas-plot-near-hyderabad-weekend-home", "permanent": true },
+    { "source": "/blog/farm-plot-buying-checklist-7-things-to-verify", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/blog/farm-plot-buying-checklist-7-things-to-verify.html", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/blog/farm-plot-buying-checklist-7-things-to-verify/index", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/blog/farm-plot-buying-checklist-7-things-to-verify/index.html", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/farm-plot-buying-checklist-7-things-to-verify/index", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/farm-plot-buying-checklist-7-things-to-verify/index.html", "destination": "/farm-plot-buying-checklist-7-things-to-verify", "permanent": true },
+    { "source": "/blog/farmland-near-nh-44-location-benefits-connectivity", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true },
+    { "source": "/blog/farmland-near-nh-44-location-benefits-connectivity.html", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true },
+    { "source": "/blog/farmland-near-nh-44-location-benefits-connectivity/index", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true },
+    { "source": "/blog/farmland-near-nh-44-location-benefits-connectivity/index.html", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true },
+    { "source": "/farmland-near-nh-44-location-benefits-connectivity/index", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true },
+    { "source": "/farmland-near-nh-44-location-benefits-connectivity/index.html", "destination": "/farmland-near-nh-44-location-benefits-connectivity", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
